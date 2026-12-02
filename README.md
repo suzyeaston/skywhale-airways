@@ -1,5 +1,11 @@
 # Skywhale Airways ✈ 🐋
 
+## Project relationship · December 2026
+
+Skywhale Airways is a separately maintained collaborative film and web-world. It is listed in the [suzyeaston.ca project registry](https://github.com/suzyeaston/suzyeastonca/blob/main/projects.json), but is **not** an imported application, vendored snapshot or component of the site's WordPress deployment.
+
+The film microsite, its assets, festival materials and shop integrations remain here. The central hub handles its own portfolio listing and navigation. Continue Skywhale implementation PRs in this repository; changes to the hub's project listing belong in [suzyeastonca](https://github.com/suzyeaston/suzyeastonca). Keep the separate deployment and collaboration boundaries intact. The deployment notes below are dated records, not a new verification of hosting, checkout or domain status.
+
 A scroll-driven, heavy-WebGL microsite for the animation _A Psychedelic Airport
 for Time Travelers_ — **AI Film Club · Retro Challenge · June 2026**, by
 **Kris Krug & Suzy Easton**. _Skywhale Airways_ is the in-world airline brand
